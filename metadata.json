@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Sentinel - Password Analyzer",
+  "description": "A secure, client-side password strength analyzer and breach checker featuring SHA-256 hashing and real-time security feedback.",
+  "requestFramePermissions": []
+}
